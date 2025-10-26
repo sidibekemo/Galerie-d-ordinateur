@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+h1 {
+    text-align: center;
+    color: #fff;
+    margin-top: 20px;
+    background-color: #3cb371;
+    padding: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #000;
+    color: #fff;
+    padding: 8px;
+    z-index: 100;
+}
+.skip-link:focus {
+    top: 0;
+}
+
+header {
+    background-color: #3cb371;
+    color: white;
+    padding: 10px 0;
+    
+    text-align: center;
+}
+#image {
+    width: 600px;
+    height: 500px;
+    margin: 20px auto;
+    text-align: center;
+    line-height: 400px;
+    font-size: 1.2em;
+    color: #fff;
+    background-color: #555;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    transition: background-image 0.5s ease;
+}
+
+.thumbnails {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 10px;
+    width: 600px;
+    margin: 0 auto;
+}
+
+.thumbnails img {
+    width: 100%;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.thumbnails img:hover {
+    transform: scale(1.1);
+    border-color: #3cb371;
+}
+
+.footer {
+    background-color: #3cb371;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}

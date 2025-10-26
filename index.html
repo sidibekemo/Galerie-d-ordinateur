@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">Passer au contenu principal</a>
+
+    <header>
+           <h1>Bienvenue sur notre Galerie d'ordinateur</h1>
+    </header>
+
+    <main id="main-content">
+        <div id="image">Hover over an image below to display here</div>
+
+        <div class="thumbnails">
+            <img src="images/thumb1.jpeg" alt="Image 1 description" class="preview" onmouseover="upDate(this)" onmouseout="unDo()">
+            <img src="images/thumb2.jpeg" alt="Image 2 description" class="preview" onmouseover="upDate(this)" onmouseout="unDo()">
+            <img src="images/thumb6.jpeg" alt="Image 3 description" class="preview" onmouseover="upDate(this)" onmouseout="unDo()">
+            <img src="images/thumb4.jpeg" alt="Image 4 description" class="preview" onmouseover="upDate(this)" onmouseout="unDo()">
+            <img src="images/thumb5.jpeg" alt="Image 5 description" class="preview" onmouseover="upDate(this)" onmouseout="unDo()">
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Parc Nature & Loisirs. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
